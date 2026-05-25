@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Never commit SSH keys copied into the project tree
+github
+github.pub
